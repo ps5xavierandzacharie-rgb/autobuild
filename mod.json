@@ -1,0 +1,31 @@
+{
+	"geode": "6.1.0",
+	"gd": { "win": "2.2091", "android": "2.2091" },
+	"id": "yf.auto-decorator",
+	"name": "Autobuild",
+	"version": "v2.0.5",
+	"developer": "ikbenyfer",
+	"description": "Builds playable levels in every difficulty and decorates them automatically, inside the level editor.",
+	"tags": ["editor"],
+	"dependencies": {
+		"geode.node-ids": ">=v1.24.0"
+	},
+	"resources": {
+		"files": ["presets/*.json", "resources/text/*.md"],
+		"sprites": ["resources/*.png"]
+	},
+	"settings": {
+		"max-objects": {
+			"type": "int",
+			"name": "Max generated objects",
+			"description": "Upper limit for the number of decoration objects in one generation.",
+			"default": 40000, "min": 500, "max": 60000
+		},
+		"backups-per-level": {
+			"type": "int",
+			"name": "Backups per level",
+			"description": "How many automatic backups are kept for each level.",
+			"default": 10, "min": 1, "max": 100
+		}
+	}
+}
