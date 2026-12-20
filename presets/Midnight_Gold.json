@@ -1,0 +1,3 @@
+{ "version": 1, "name": "Midnight Gold", "base-style": "modern",
+  "palette": { "fill": "#12141f", "tile": "#242838", "line": "#ffd479", "detail": "#b8862f", "accent": "#fff2c9", "glow": "#ffb43c", "background-far": "#1d2133", "background-light": "#5c4a24", "sky": "#161a2b", "ground": "#0d0f18" },
+  "disabled-objects": [], "density": 60, "detail": 70, "glow": 55, "background": 75, "randomness": 35, "symmetry": true, "level-colors": true, "seed": "2024" }

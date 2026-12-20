@@ -1,0 +1,3 @@
+{ "version": 1, "name": "Toxic Lab", "base-style": "tech",
+  "palette": { "fill": "#0c1408", "tile": "#25401a", "line": "#a6ff3d", "detail": "#4f9c24", "accent": "#e6ffb0", "glow": "#6dff2e", "background-far": "#1a2e12", "background-light": "#3a6b1e", "sky": "#12200c", "ground": "#0a1206" },
+  "disabled-objects": [], "density": 65, "detail": 75, "glow": 70, "background": 75, "randomness": 45, "symmetry": true, "level-colors": true, "seed": "7331" }
