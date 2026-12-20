@@ -1,0 +1,32 @@
+name: android
+on:
+  workflow_dispatch:
+  push:
+    branches: [android]
+permissions:
+  contents: read
+jobs:
+  build:
+    strategy:
+      fail-fast: false
+      matrix:
+        target: [Android32, Android64]
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: geode-sdk/build-geode-mod@main
+        with:
+          sdk: v6.1.0
+          target: ${{ matrix.target }}
+          combine: true
+  package:
+    runs-on: ubuntu-latest
+    needs: build
+    steps:
+      - uses: geode-sdk/build-geode-mod/combine@main
+        id: build
+      - uses: actions/upload-artifact@v4
+        with:
+          name: android
+          path: ${{ steps.build.outputs.build-output }}
